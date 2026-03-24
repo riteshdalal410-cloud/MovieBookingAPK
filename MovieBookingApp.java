@@ -44,13 +44,13 @@ public class MovieBookingApp extends JFrame {
         headerPanel.setBackground(new Color(10, 10, 10));
         headerPanel.setBorder(BorderFactory.createEmptyBorder(15, 10, 15, 10));
 
-        // 🔥 Heading
+        //  Heading
         JLabel heading = new JLabel();
         heading.setAlignmentX(Component.CENTER_ALIGNMENT);
         heading.setFont(new Font("Segoe UI", Font.BOLD, 26));
         heading.setForeground(Color.WHITE);
 
-        // 🔥 Logo
+        // Logo
         JLabel logoLabel = new JLabel();
         logoLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -69,7 +69,7 @@ public class MovieBookingApp extends JFrame {
         subLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
         subLabel.setForeground(Color.GRAY);
 
-        // 🔥 INPUT PANEL (INSIDE HEADER)
+        //  INPUT PANEL (INSIDE HEADER)
         JPanel topPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 10));
         topPanel.setBackground(new Color(20, 20, 20));
 
